@@ -1,8 +1,8 @@
 # Tesla Model 3 custom wraps
 
-**25 digital wraps for Tesla Paint Shop.** Made for the 2025 Model 3 RWD using Tesla’s [2024+ Standard & Premium template](https://github.com/teslamotors/custom-wraps/tree/master/model3-2024-base). Each design changes the car you see on the touchscreen and in the Tesla app.
+**27 digital wraps for Tesla Paint Shop.** Made for the 2025 Model 3 RWD using Tesla’s [2024+ Standard & Premium template](https://github.com/teslamotors/custom-wraps/tree/master/model3-2024-base). Each design changes the car you see on the touchscreen and in the Tesla app.
 
-[See all 25 designs](Previews/All-Wraps.jpg) · [Download all PNGs](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Packs/All25.zip) · [How to install](#how-to-install)
+[See all 27 designs](Previews/All-Wraps.jpg) · [Download all PNGs](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Packs/All27.zip) · [How to install](#how-to-install)
 
 [![Ghost of Yōtei on a Model 3 in Park. Atsu faces into the wind below a snowcapped mountain.](Previews/GhostofYotei.webp)](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Wraps/GhostofYotei.png)
 
@@ -10,11 +10,23 @@
 
 ## Find a wrap
 
-[Art & games](#art-and-games) · [After Dark](#after-dark) · [Velocity](#velocity) · [Joyride](#joyride) · [Originals](#originals)
+[Thunder Rex & Neva Reversed](#encore) · [Art & games](#art-and-games) · [After Dark](#after-dark) · [Velocity](#velocity) · [Joyride](#joyride) · [Originals](#originals)
 
 **Tap a car or its name** to open the square PNG for upload. The rotated shapes are the car’s body panels. Save the whole image with its transparent background.
 
-For a closer look, [download the repository ZIP](https://github.com/rjballmer/tesla-wraps/archive/refs/heads/main.zip), unzip it and open `Gallery.html` in a browser. Compare all 25 cars in Park, from either side or from the rear. Select a car and choose **Save PNG**.
+For a closer look, [download the repository ZIP](https://github.com/rjballmer/tesla-wraps/archive/refs/heads/main.zip), unzip it and open `Gallery.html` in a browser. Compare all 27 cars in Park, from either side or from the rear. Select a car and choose **Save PNG**.
+
+### Encore
+
+[Download both wraps](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Packs/Encore.zip)
+
+| [![A roaring T. rex in front of an erupting volcano, with an amber eye on the hood](Previews/ThunderRex.webp)](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Wraps/ThunderRex.png)<br>**[Thunder Rex · PNG](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Wraps/ThunderRex.png)** | [![Alba and the white wolf cub racing through snow on the driver’s side](Previews/NevaReversed.webp)](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Wraps/NevaReversed.png)<br>**[Neva Reversed · PNG](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Wraps/NevaReversed.png)** |
+|:---:|:---:|
+| [Driver](Previews/Driver/ThunderRex.webp) · [Passenger](Previews/Passenger/ThunderRex.webp) · [Hood](Previews/Hood/ThunderRex.webp) · [Rear](Previews/Rear/ThunderRex.webp) | [Driver](Previews/Driver/NevaReversed.webp) · [Passenger](Previews/Passenger/NevaReversed.webp) · [Hood](Previews/Hood/NevaReversed.webp) · [Rear](Previews/Rear/NevaReversed.webp) |
+
+**Thunder Rex** gives the front bumper a toothy grin. Look under the tail on the passenger side for a youngster keeping up with its parent. A hatchling peeks out of an eggshell on the trunk.
+
+**Neva Reversed** puts the winter run on the driver’s side and the autumn ride on the passenger side. Only the two side scenes have traded places. Choose [the original Neva](https://raw.githubusercontent.com/rjballmer/tesla-wraps/main/Wraps/Neva.png) for the autumn ride in Park.
 
 ### Art and games
 
@@ -72,7 +84,7 @@ Look for Epona at sunset on [Ocarina of Time’s passenger side](Previews/Passen
 
 ## Artwork and fit
 
-All 25 [upload files](Wraps/) are 1024 × 1024 transparent PNGs under 1 MB. We checked coverage across all 16 regions of the template and compared the files inside each pack with the originals. [SHA-256 checksums](SHA256SUMS) are included.
+All 27 [upload files](Wraps/) are 1024 × 1024 transparent PNGs under 1 MB. We checked coverage across all 16 regions of the template and compared the files inside each pack with the originals. [SHA-256 checksums](SHA256SUMS) are included.
 
 The [previews](Previews/) use a [reference Model 3](https://teslawrapgallery.com/visualizer/). Camera angles, trim and lighting may differ on your display. The artwork combines AI-assisted illustration with graphics drawn and aligned to the shape of the car.
 
